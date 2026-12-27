@@ -1,0 +1,29 @@
+# 签名文件与本地密钥
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.der
+*.key
+keystore.properties
+signing.properties
+local.properties
+*.env
+
+# 本机构建产物
+work/
+build/
+out/
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+
+# 编辑器与系统文件
+.idea/
+.gradle/
+.vscode/
+.DS_Store
+Thumbs.db
