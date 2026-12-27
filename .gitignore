@@ -21,6 +21,9 @@ out/
 *.dex
 *.class
 
+# 随仓库发布的APK
+!dist/青桥.apk
+
 # 编辑器与系统文件
 .idea/
 .gradle/
